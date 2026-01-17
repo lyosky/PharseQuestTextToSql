@@ -1,0 +1,6 @@
+{
+  "OutputOptions": {
+    "GenerateUpdateSql": true,
+    "GenerateReplaceIntoSql": false
+  }
+}
