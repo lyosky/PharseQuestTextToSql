@@ -1,0 +1,12 @@
+MyQuestData = { 
+	{ 
+		["questID"] = 28573, 
+		["msgType"] = "reward", 
+		["rewardText"] = "你愿意帮忙就太好了，不过我们现在的形势非常吃紧，必须尽力而为。", 
+	}, 
+	{ 
+		["questID"] = 26093, 
+		["msgType"] = "progress", 
+		["progressText"] = "事关激流堡存亡大计，$N。不要浪费时间。", 
+	}, 
+}

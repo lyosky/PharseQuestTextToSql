@@ -1,0 +1,64 @@
+# 忽略 Visual Studio 配置文件
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 忽略编译输出目录
+bin/
+obj/
+out/
+
+# 忽略 NuGet 包
+*.nupkg
+*.snupkg
+**/packages/*
+
+# 忽略 .NET 构建产物
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# 忽略 Rider 配置
+.idea/
+
+# 忽略生成的 SQL 文件
+update_sql_*.sql
+
+# 忽略日志文件
+*.log
+
+# 忽略临时文件
+*.tmp
+*.temp
+~$*
+
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 忽略用户特定的配置
+*.usersettings
